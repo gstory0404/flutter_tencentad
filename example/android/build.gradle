@@ -1,18 +1,20 @@
-buildscript {
-    repositories {
-        google()
-        jcenter()
-    }
+def tencentAd = project(':flutter_tencentad')
 
-    dependencies {
-        classpath 'com.android.tools.build:gradle:7.4.2'
-    }
+// The shared plugin still uses jcenter(), which Gradle 9 removed.
+def pluginBuildscriptRepositories = tencentAd.buildscript.repositories
+pluginBuildscriptRepositories.ext.jcenter = { pluginBuildscriptRepositories.mavenCentral() }
+
+allprojects { currentProject ->
+    def projectRepositories = currentProject.repositories
+    projectRepositories.google()
+    projectRepositories.mavenCentral()
+    projectRepositories.ext.jcenter = { projectRepositories.mavenCentral() }
 }
 
-allprojects {
-    repositories {
-        google()
-        mavenCentral()
+// The plugin's AndroidX dependencies need the example's newer compile SDK.
+tencentAd.plugins.withId('com.android.library') {
+    tencentAd.androidComponents.finalizeDsl { library ->
+        library.compileSdk = project(':app').android.compileSdk
     }
 }
 

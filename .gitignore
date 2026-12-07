@@ -27,18 +27,28 @@
 .pub-cache/
 .pub/
 /build/
+/coverage/
+/example/coverage/
 
 # Android related
 **/android/**/gradle-wrapper.jar
-**/android/.gradle
+**/android/.gradle/
+**/android/.kotlin/
+**/android/**/.cxx/
+**/android/**/.externalNativeBuild/
+**/android/**/build/
 **/android/captures/
 **/android/gradlew
 **/android/gradlew.bat
 **/android/local.properties
 **/android/**/GeneratedPluginRegistrant.java
 **/android/key/
+**/android/**/key.properties
+**/android/**/*.jks
+**/android/**/*.keystore
 
 # iOS/XCode related
+**/ios/build/
 **/ios/**/*.mode1v3
 **/ios/**/*.mode2v3
 **/ios/**/*.moved-aside
