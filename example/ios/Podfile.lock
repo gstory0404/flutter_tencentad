@@ -2,8 +2,8 @@ PODS:
   - Flutter (1.0.0)
   - flutter_tencentad (0.0.1):
     - Flutter
-    - GDTMobSDK (= 4.16.05)
-  - GDTMobSDK (4.16.05)
+    - GDTMobSDK (= 4.16.12)
+  - GDTMobSDK (4.16.12)
 
 DEPENDENCIES:
   - Flutter (from `Flutter`)
@@ -20,10 +20,10 @@ EXTERNAL SOURCES:
     :path: ".symlinks/plugins/flutter_tencentad/ios"
 
 SPEC CHECKSUMS:
-  Flutter: e0871f40cf51350855a761d2e70bf5af5b9b5de7
-  flutter_tencentad: 8f5465d29cb7c97e37694d9207c4aa2238e9ff8e
-  GDTMobSDK: 29605d509a4c2ff68afce3736ffc32d6e7290e71
+  Flutter: 71a624a5bc0c04062bf19101d501e466baf2fb47
+  flutter_tencentad: 80be7beb715871623ce7ecb4b20a6073e942dfe2
+  GDTMobSDK: 1e7818880063ba81fa87762c01cfcfb99779ee06
 
-PODFILE CHECKSUM: cf0c950f7e9a456b4e325f5b8fc0f98906a3705a
+PODFILE CHECKSUM: 602a0eef199e7b9045e0f577964e31a1694bbea3
 
 COCOAPODS: 1.16.2
